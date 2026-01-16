@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "The Anti-AI Designer",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King."
+  },
+  "typography": {
+    "headings": {
+      "fontFamily": "Syne, sans-serif",
+      "weights": ["700", "800"],
+      "tracking": "-0.02em",
+      "usage": "Use for all H1-H3 headings. Bold, expressive, and tight."
+    },
+    "body": {
+      "fontFamily": "DM Sans, sans-serif",
+      "weights": ["400", "500"],
+      "tracking": "0em",
+      "usage": "Use for all body text, UI labels, and buttons. Clean and legible."
+    },
+    "mono": {
+      "fontFamily": "JetBrains Mono, monospace",
+      "usage": "Use for code snippets, technical specs, and decorative 'data' elements."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#1e1b4b",
+        "foreground": "#ffffff",
+        "description": "Deep Indigo - Represents Tech, Trust, and Depth."
+      },
+      "secondary": {
+        "DEFAULT": "#ccf381",
+        "foreground": "#1e1b4b",
+        "description": "Electric Lime - Represents Creativity, Energy, and Action."
+      },
+      "accent": {
+        "DEFAULT": "#4338ca",
+        "foreground": "#ffffff",
+        "description": "Vivid Violet - For gradients and highlights."
+      },
+      "background": {
+        "light": "#f8fafc",
+        "dark": "#020617"
+      },
+      "surface": {
+        "light": "rgba(255, 255, 255, 0.7)",
+        "dark": "rgba(2, 6, 23, 0.7)",
+        "blur": "backdrop-blur-xl"
+      }
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-br from-indigo-950 via-slate-900 to-black",
+      "text": "bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-400",
+      "beam": "from-indigo-500 via-purple-500 to-indigo-500"
+    }
+  },
+  "layout": {
+    "grid": {
+      "marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8",
+      "dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4"
+    },
+    "spacing": {
+      "section": "py-24 md:py-32",
+      "container": "px-6 md:px-12 lg:px-24",
+      "element": "p-6 or p-8"
+    },
+    "containers": {
+      "glass": "bg-white/10 dark:bg-black/40 backdrop-blur-xl border border-white/20 dark:border-white/10 shadow-xl",
+      "solid": "bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#ccf381] text-[#1e1b4b] hover:bg-[#bbf7d0] font-bold rounded-full px-8 py-4 transition-transform hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(204,243,129,0.3)]",
+      "secondary": "bg-transparent border border-white/20 text-white hover:bg-white/10 rounded-full px-8 py-4 backdrop-blur-sm transition-all",
+      "ghost": "text-slate-400 hover:text-white hover:bg-white/5 rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "feature": "group relative overflow-hidden rounded-3xl bg-slate-900/50 border border-white/10 p-8 hover:border-indigo-500/50 transition-colors",
+      "pricing": "relative rounded-3xl bg-slate-950 border border-slate-800 p-10 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-500"
+    },
+    "inputs": {
+      "default": "bg-slate-900/50 border-white/10 focus:border-indigo-500 focus:ring-indigo-500/20 rounded-xl h-12 px-4 text-white placeholder:text-slate-500"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-300 ease-out",
+      "slow": "transition-all duration-700 ease-in-out"
+    },
+    "animations": {
+      "fadeIn": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5 }
+      },
+      "stagger": {
+        "container": {
+          "hidden": { "opacity": 0 },
+          "show": {
+            "opacity": 1,
+            "transition": { "staggerChildren": 0.1 }
+          }
+        },
+        "item": {
+          "hidden": { "opacity": 0, "y": 20 },
+          "show": { "opacity": 1, "y": 0 }
+        }
+      }
+    }
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1765164478579-2c041dad2c7d?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Abstract futuristic blue glass waves representing flow and technology",
+      "usage": "Hero background with overlay"
+    },
+    "tech_services": {
+      "url": "https://images.unsplash.com/photo-1761554845799-6aa2ef090925?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "3D glass squares floating in blue light",
+      "usage": "Technology Solutions section feature image"
+    },
+    "creative_services": {
+      "url": "https://images.unsplash.com/photo-1682506457554-b34c9682e985?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Video editing suite with neon lighting",
+      "usage": "Creative Services section feature image"
+    },
+    "marketing_services": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Performance analytics dashboard on laptop",
+      "usage": "Digital Marketing section feature image"
+    },
+    "team": {
+      "url": "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Diverse corporate team smiling",
+      "usage": "About Us or Team section"
+    },
+    "logos": [
+      "https://images.unsplash.com/photo-1520865649274-dfc80824ab25?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1721974321093-c39a7c451f99?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "https://images.unsplash.com/photo-1654842493917-49d75a9eaafd?crop=entropy&cs=srgb&fm=jpg&q=85"
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use generic 'Inter' font for headings. Use 'Syne'.",
+    "Avoid full-screen flat colors. Use noise, gradients, or glass textures.",
+    "Buttons must have a 'glow' or 'lift' effect on hover.",
+    "Use 'Bento' grids for service listings, not simple rows.",
+    "Ensure all text has sufficient contrast (WCAG AA).",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons.",
+    "Implement 'dark mode' toggle but default to a rich, deep dark theme for the 'Tech' feel, or a clean, high-contrast light theme.",
+    "Add 'data-testid' to all interactive elements."
+  ],
+  "instructions_to_main_agent": "You are building a high-end IT & Creative Agency site. Use the provided colors and fonts. Implement the 'Tracing Beam' effect for pricing cards. Use the 'Glassmorphism' style for the header. Ensure the 'Services' page uses a Bento grid layout. Integrate Stripe for checkout. Use OpenAI for the service recommendation chat."
+}
